@@ -36,6 +36,8 @@ Both: 6 tools (no graph tools), temperature 0.2, top_p 0.95, output 8192, thinki
 
 ## Decisions
 
+- 2026-12-03 (FINAL RESULT, preliminary private LB): team AgenticForge private rank 1442 of 7238 with 0.15 (selected 57148148: public 0.22 / private 0.15; 57721605: public 0.20 / private 0.13); no medal in the LB data. Public LB rank was 37 (0.22). Private scores of other team submissions: best 0.18 (58187558 E38 repeat, 57168833 v7), v17 58329978 private 0.17 (the earlier agreed pick would have given rank 306-1284). Private top: 0.34 (Yurnero), then 0.22 x3, 0.20 ranks 5-43.
+
 - 2026-12-02 (final): SELECTED on Kaggle by Claude in Hammad's Chrome, on Hammad's instruction: 57148148 (0.22, Sam Budget-Fit v4) + 57721605 (0.20, Minghao). Counter 2/2, verified after reload via the Selected filter. This replaces the Sam + v17 pair agreed 2026-11-21; Hammad to inform Minghao.
 
 - 2026-12-02: no further submission (deadline 23:59 UTC; scores take 20-40 h). Final picks to select: Sam 57148148 + v17 58329978.

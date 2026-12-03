@@ -7,6 +7,7 @@
 [![Kaggle](https://img.shields.io/badge/Kaggle-Gemma%204%20Developer%20Agent-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/gemma-4-developer-agent)
 [![Model](https://img.shields.io/badge/model-Gemma%204%2031B%20QAT-4285F4?logo=google&logoColor=white)](https://www.kaggle.com/models/google/gemma-4)
 [![Framework](https://img.shields.io/badge/framework-Google%20ADK-34A853)](https://google.github.io/adk-docs/)
+[![Final private rank](https://img.shields.io/badge/private%20rank-1442%20%2F%207238-00B894)](#results)
 [![Best public score](https://img.shields.io/badge/best%20public%20score-0.22-F47230)](#results)
 [![Submissions](https://img.shields.io/badge/submissions-78-6A4CE2)](docs/data/submissions.csv)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
@@ -29,7 +30,8 @@ This repository holds our whole journey:
 
 <table>
 <tr>
-<td align="center"><b>0.22</b><br/><sub>best public score</sub></td>
+<td align="center"><b>1442 / 7238</b><br/><sub>final private rank (0.15)</sub></td>
+<td align="center"><b>0.22</b><br/><sub>best public score (rank 37)</sub></td>
 <td align="center"><b>0.24</b><br/><sub>leaderboard top</sub></td>
 <td align="center"><b>78</b><br/><sub>submissions (57 scored)</sub></td>
 <td align="center"><b>27</b><br/><sub>agent bundles</sub></td>
@@ -48,10 +50,12 @@ This repository holds our whole journey:
 
 **The two final selections** are ringed. Both are draws of the same bundle, *Sam Budget-Fit v4*. One run of 58 public tasks has a noise of about ±0.03, so identical files have scored anywhere from 0.12 to 0.22. That noise was the central fact of this competition. Every agent family we tried landed inside it.
 
-| Selected | Ref | Bundle | Public score |
-|:---:|---|---|:---:|
-| ✅ | `57148148` | Sam Budget-Fit v4 (`a699972ff67a`) | **0.22** |
-| ✅ | `57721605` | Sam Budget-Fit v4, second draw | **0.20** |
+| Selected | Ref | Bundle | Public score | Private score |
+|:---:|---|---|:---:|:---:|
+| ✅ | `57148148` | Sam Budget-Fit v4 (`a699972ff67a`) | **0.22** | 0.15 |
+| ✅ | `57721605` | Sam Budget-Fit v4, second draw | **0.20** | 0.13 |
+
+**Final result** (preliminary private leaderboard, 2026-12-03): team **AgenticForge** placed **1442 of 7238** with a private score of **0.15**, after ranking 37th on the public leaderboard. The noise cut both ways. Our best private scores were 0.18, from two submissions that were not selected, and the earlier v17 pick would have scored 0.17. On the private board, only three teams kept 0.22. Choosing picks by their best public draw was the lesson we paid for.
 
 The full list is in [`docs/data/submissions.csv`](docs/data/submissions.csv), and the reasoning behind each submission is in [`docs/EXPERIMENT_LOG.md`](docs/EXPERIMENT_LOG.md).
 
