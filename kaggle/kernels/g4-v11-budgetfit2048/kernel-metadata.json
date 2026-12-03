@@ -1,0 +1,18 @@
+{
+  "id": "malikhammadfarooq/g4-v11-budgetfit2048",
+  "title": "G4 v11 budgetfit2048",
+  "code_file": "g4-v11-budgetfit2048.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "model_sources": []
+}

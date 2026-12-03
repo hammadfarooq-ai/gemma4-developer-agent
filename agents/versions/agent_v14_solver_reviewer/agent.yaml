@@ -1,0 +1,6 @@
+agent_class: SequentialAgent
+name: swe_agent
+description: Solver edits the code, then a reviewer verifies the patch against the issue and repairs it.
+sub_agents:
+  - config_path: sub_agents/solver.yaml
+  - config_path: sub_agents/reviewer.yaml

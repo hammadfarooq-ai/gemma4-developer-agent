@@ -1,0 +1,26 @@
+# Competition data: tasks.jsonl holds gold patches and test patches (Kaggle rules: do not redistribute)
+/data/
+
+# Run outputs: traces contain task repository code and gold-control results
+/results/
+
+# Third-party harness source and other people's public notebooks (link to them instead)
+/reference/
+
+# Team-private files: team members' runs, rows and handoff zips
+/team/
+
+# Old loose zips
+/archive/
+
+# Notebook that embeds gold patches for a harness control run
+/kaggle/kernels/g4-gold-control/
+
+# Secrets and local clutter
+kaggle.json
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" role="img" aria-label="Public score of each daily new-technique submission">
+<style>
+  .bg { fill: #ffffff; }
+  .t1 { fill: #191919; } .t2 { fill: #666666; }
+  .grid { stroke: #e6e6e6; } .axis { stroke: #bdbdbd; }
+  .s1 { fill: #257de0; } .s2 { fill: #f47230; } .s3 { fill: #00b894; } .s0 { fill: #a3a3a3; }
+  .ref { stroke: #666666; } .ring { stroke: #191919; fill: none; }
+  .gap { stroke: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191919; }
+    .t1 { fill: #efefef; } .t2 { fill: #9c9c9c; }
+    .grid { stroke: #2e2e2e; } .axis { stroke: #555555; }
+    .s1 { fill: #338ced; } .s2 { fill: #e76624; } .s3 { fill: #00a888; } .s0 { fill: #6b6b6b; }
+    .ref { stroke: #9c9c9c; } .ring { stroke: #efefef; }
+    .gap { stroke: #191919; }
+  }
+  text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+</style>
+<rect class="bg" rx="12"/>
+<text class="t1" x="24" y="30" font-size="17" font-weight="600">Daily new-technique submissions (2026-11-20 to 12-01)</text>
+<text class="t2" x="24" y="50" font-size="12.5">One draw each. Dashed line: mean of the 26 scored Sam / E-series draws (0.165). Every result sits inside that family's 0.12 to 0.22 range.</text>
+<line class="grid" x1="214.0" x2="214.0" y1="76" y2="356" stroke-width="1"/><text class="t2" x="214.0" y="374" font-size="11" text-anchor="middle">0.00</text>
+<line class="grid" x1="331.2" x2="331.2" y1="76" y2="356" stroke-width="1"/><text class="t2" x="331.2" y="374" font-size="11" text-anchor="middle">0.05</text>
+<line class="grid" x1="448.4" x2="448.4" y1="76" y2="356" stroke-width="1"/><text class="t2" x="448.4" y="374" font-size="11" text-anchor="middle">0.10</text>
+<line class="grid" x1="565.6" x2="565.6" y1="76" y2="356" stroke-width="1"/><text class="t2" x="565.6" y="374" font-size="11" text-anchor="middle">0.15</text>
+<line class="grid" x1="682.8" x2="682.8" y1="76" y2="356" stroke-width="1"/><text class="t2" x="682.8" y="374" font-size="11" text-anchor="middle">0.20</text>
+<line class="grid" x1="800.0" x2="800.0" y1="76" y2="356" stroke-width="1"/><text class="t2" x="800.0" y="374" font-size="11" text-anchor="middle">0.25</text>
+<text class="t1" x="202" y="105.0" font-size="12.5" text-anchor="end">v19 short prompt (public)</text>
+<path class="s2" d="M214,92.0 h277.3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-277.3 z"><title>v19 short prompt (public): 0.12 (ref 58620270)</title></path>
+<text class="t1" x="503.3" y="105.0" font-size="12" font-weight="600">0.12</text>
+<text class="t1" x="202" y="139.0" font-size="12.5" text-anchor="end">v20 checked editor skill</text>
+<path class="s3" d="M214,126.0 h417.9 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-417.9 z"><title>v20 checked editor skill: 0.18 (ref 58700862)</title></path>
+<text class="t1" x="643.9" y="139.0" font-size="12" font-weight="600">0.18</text>
+<text class="t1" x="202" y="173.0" font-size="12.5" text-anchor="end">v20b repeat of v20</text>
+<text class="t2" x="220" y="173.0" font-size="12" font-style="italic">no score: exceeded the 12 h runtime</text>
+<text class="t1" x="202" y="207.0" font-size="12.5" text-anchor="end">v22 change-site check</text>
+<path class="s3" d="M214,194.0 h300.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-300.7 z"><title>v22 change-site check: 0.13 (ref 58771730)</title></path>
+<text class="t1" x="526.7" y="207.0" font-size="12" font-weight="600">0.13</text>
+<text class="t1" x="202" y="241.0" font-size="12.5" text-anchor="end">v25 issue anchor</text>
+<path class="s3" d="M214,228.0 h394.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-394.5 z"><title>v25 issue anchor: 0.17 (ref 58945576)</title></path>
+<text class="t1" x="620.5" y="241.0" font-size="12" font-weight="600">0.17</text>
+<text class="t1" x="202" y="275.0" font-size="12.5" text-anchor="end">v25b repeat of v25</text>
+<path class="s3" d="M214,262.0 h347.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-347.6 z"><title>v25b repeat of v25: 0.15 (ref 59034302)</title></path>
+<text class="t1" x="573.6" y="275.0" font-size="12" font-weight="600">0.15</text>
+<text class="t1" x="202" y="309.0" font-size="12.5" text-anchor="end">v27 fuzzy editor</text>
+<path class="s3" d="M214,296.0 h277.3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-277.3 z"><title>v27 fuzzy editor: 0.12 (ref 59109552)</title></path>
+<text class="t1" x="503.3" y="309.0" font-size="12" font-weight="600">0.12</text>
+<text class="t1" x="202" y="343.0" font-size="12.5" text-anchor="end">v28 line-range fallback</text>
+<path class="s3" d="M214,330.0 h347.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-347.6 z"><title>v28 line-range fallback: 0.15 (ref 59190209)</title></path>
+<text class="t1" x="573.6" y="343.0" font-size="12" font-weight="600">0.15</text>
+<line class="ref" x1="599.9" x2="599.9" y1="72" y2="356" stroke-width="1.5" stroke-dasharray="5 4"/><text class="t2" x="605.9" y="70" font-size="11.5">Sam family mean</text>
+</svg>

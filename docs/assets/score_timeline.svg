@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-label="Public score of every team submission over time">
+<style>
+  .bg { fill: #ffffff; }
+  .t1 { fill: #191919; } .t2 { fill: #666666; }
+  .grid { stroke: #e6e6e6; } .axis { stroke: #bdbdbd; }
+  .s1 { fill: #257de0; } .s2 { fill: #f47230; } .s3 { fill: #00b894; } .s0 { fill: #a3a3a3; }
+  .ref { stroke: #666666; } .ring { stroke: #191919; fill: none; }
+  .gap { stroke: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191919; }
+    .t1 { fill: #efefef; } .t2 { fill: #9c9c9c; }
+    .grid { stroke: #2e2e2e; } .axis { stroke: #555555; }
+    .s1 { fill: #338ced; } .s2 { fill: #e76624; } .s3 { fill: #00a888; } .s0 { fill: #6b6b6b; }
+    .ref { stroke: #9c9c9c; } .ring { stroke: #efefef; }
+    .gap { stroke: #191919; }
+  }
+  text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+</style>
+<rect class="bg" rx="12"/>
+<text class="t1" x="56" y="30" font-size="17" font-weight="600">Public score of every team submission</text>
+<text class="t2" x="56" y="50" font-size="12.5">Gemma 4 Developer Agent, 2026-09-24 to 2026-12-02. Ringed: the two final selections.</text>
+<circle class="s1" cx="61" cy="70" r="5"/><text class="t2" x="71" y="74" font-size="12">Sam Budget-Fit v4 and E-series (team)</text>
+<circle class="s2" cx="319.8" cy="70" r="5"/><text class="t2" x="329.8" y="74" font-size="12">Public bundles, re-run unchanged</text>
+<circle class="s3" cx="546.6" cy="70" r="5"/><text class="t2" x="556.6" y="74" font-size="12">Our own new techniques</text>
+<circle class="s0" cx="709.4000000000001" cy="70" r="5"/><text class="t2" x="719.4000000000001" y="74" font-size="12">Early baselines</text>
+<line class="grid" x1="56" x2="896" y1="372.0" y2="372.0" stroke-width="1"/><text class="t2" x="48" y="376.0" font-size="11" text-anchor="end">0.00</text>
+<line class="grid" x1="56" x2="896" y1="316.0" y2="316.0" stroke-width="1"/><text class="t2" x="48" y="320.0" font-size="11" text-anchor="end">0.05</text>
+<line class="grid" x1="56" x2="896" y1="260.0" y2="260.0" stroke-width="1"/><text class="t2" x="48" y="264.0" font-size="11" text-anchor="end">0.10</text>
+<line class="grid" x1="56" x2="896" y1="204.0" y2="204.0" stroke-width="1"/><text class="t2" x="48" y="208.0" font-size="11" text-anchor="end">0.15</text>
+<line class="grid" x1="56" x2="896" y1="148.0" y2="148.0" stroke-width="1"/><text class="t2" x="48" y="152.0" font-size="11" text-anchor="end">0.20</text>
+<line class="grid" x1="56" x2="896" y1="92.0" y2="92.0" stroke-width="1"/><text class="t2" x="48" y="96.0" font-size="11" text-anchor="end">0.25</text>
+<line class="axis" x1="56" x2="896" y1="372.0" y2="372.0" stroke-width="1"/>
+<text class="t2" x="159.6" y="392" font-size="11" text-anchor="middle">Oct 1</text>
+<text class="t2" x="516.3" y="392" font-size="11" text-anchor="middle">Nov 1</text>
+<text class="t2" x="861.5" y="392" font-size="11" text-anchor="middle">Dec 1</text>
+<line class="ref" x1="56" x2="896" y1="103.2" y2="103.2" stroke-width="1.5" stroke-dasharray="5 4"/><text class="t2" x="892" y="97.2" font-size="11.5" text-anchor="end">Leaderboard top 0.24</text>
+<circle class="s0 gap" cx="90.5" cy="282.4" r="5" stroke-width="2"><title>2026-09-25  starter  0.08  (ref 56555206, Hammad)</title></circle>
+<circle class="s0 gap" cx="113.5" cy="316.0" r="5" stroke-width="2"><title>2026-09-27  PathFinder  0.05  (ref 56614038, Hammad)</title></circle>
+<circle class="s0 gap" cx="171.1" cy="260.0" r="5" stroke-width="2"><title>2026-10-02  unlabeled  0.10  (ref 56771600, Minghao)</title></circle>
+<circle class="s0 gap" cx="182.6" cy="338.4" r="5" stroke-width="2"><title>2026-10-03  unlabeled  0.03  (ref 56789353, Minghao)</title></circle>
+<circle class="s0 gap" cx="194.1" cy="282.4" r="5" stroke-width="2"><title>2026-10-04  unlabeled  0.08  (ref 56814160, Minghao)</title></circle>
+<circle class="s0 gap" cx="205.6" cy="316.0" r="5" stroke-width="2"><title>2026-10-05  unlabeled  0.05  (ref 56842570, Minghao)</title></circle>
+<circle class="s0 gap" cx="217.1" cy="316.0" r="5" stroke-width="2"><title>2026-10-06  unlabeled  0.05  (ref 56873174, Minghao)</title></circle>
+<circle class="s0 gap" cx="228.6" cy="226.4" r="5" stroke-width="2"><title>2026-10-07  unlabeled  0.13  (ref 56900306, Minghao)</title></circle>
+<circle class="s0 gap" cx="240.1" cy="316.0" r="5" stroke-width="2"><title>2026-10-08  unlabeled  0.05  (ref 56940595, Minghao)</title></circle>
+<circle class="s3 gap" cx="274.6" cy="237.6" r="5" stroke-width="2"><title>2026-10-11  v5  0.12  (ref 57064549, Hammad)</title></circle>
+<circle class="s0 gap" cx="274.6" cy="226.4" r="5" stroke-width="2"><title>2026-10-11  unlabeled  0.13  (ref 57064771, Minghao)</title></circle>
+<circle class="s1 gap" cx="297.6" cy="125.6" r="5" stroke-width="2"><title>2026-10-13  Sam v4  0.22  (ref 57148148, Minghao)</title></circle>
+<circle class="ring" cx="297.6" cy="125.6" r="9" stroke-width="1.5"/>
+<text class="t1" x="310.6" y="129.6" font-size="11.5" font-weight="600">0.22 final pick</text>
+<circle class="s3 gap" cx="309.2" cy="226.4" r="5" stroke-width="2"><title>2026-10-14  v7  0.13  (ref 57168833, Hammad)</title></circle>
+<circle class="s1 gap" cx="320.7" cy="237.6" r="5" stroke-width="2"><title>2026-10-15  E19  0.12  (ref 57217849, Minghao)</title></circle>
+<circle class="s1 gap" cx="332.2" cy="204.0" r="5" stroke-width="2"><title>2026-10-16  E21  0.15  (ref 57253619, Minghao)</title></circle>
+<circle class="s1 gap" cx="343.7" cy="204.0" r="5" stroke-width="2"><title>2026-10-17  Sam v4  0.15  (ref 57296093, Minghao)</title></circle>
+<circle class="s2 gap" cx="343.7" cy="226.4" r="5" stroke-width="2"><title>2026-10-17  v8  0.13  (ref 57304625, Hammad)</title></circle>
+<circle class="s2 gap" cx="355.2" cy="181.6" r="5" stroke-width="2"><title>2026-10-18  v8b  0.17  (ref 57342505, Hammad)</title></circle>
+<circle class="s1 gap" cx="360.2" cy="181.6" r="5" stroke-width="2"><title>2026-10-18  E24  0.17  (ref 57357395, Minghao)</title></circle>
+<circle class="s1 gap" cx="366.7" cy="170.4" r="5" stroke-width="2"><title>2026-10-19  E24  0.18  (ref 57398535, Minghao)</title></circle>
+<circle class="s1 gap" cx="378.2" cy="170.4" r="5" stroke-width="2"><title>2026-10-20  E24  0.18  (ref 57433890, Minghao)</title></circle>
+<circle class="s1 gap" cx="412.7" cy="204.0" r="5" stroke-width="2"><title>2026-10-23  Sam v4  0.15  (ref 57558982, Minghao)</title></circle>
+<circle class="s2 gap" cx="424.2" cy="204.0" r="5" stroke-width="2"><title>2026-10-24  v8d  0.15  (ref 57582891, Hammad)</title></circle>
+<circle class="s1 gap" cx="424.2" cy="181.6" r="5" stroke-width="2"><title>2026-10-24  E24  0.17  (ref 57599481, Minghao)</title></circle>
+<circle class="s2 gap" cx="435.7" cy="226.4" r="5" stroke-width="2"><title>2026-10-25  v8e  0.13  (ref 57623687, Hammad)</title></circle>
+<circle class="s1 gap" cx="440.7" cy="226.4" r="5" stroke-width="2"><title>2026-10-25  E24  0.13  (ref 57632263, Minghao)</title></circle>
+<circle class="s1 gap" cx="447.2" cy="204.0" r="5" stroke-width="2"><title>2026-10-26  Sam v4  0.15  (ref 57670316, Minghao)</title></circle>
+<circle class="s2 gap" cx="458.7" cy="226.4" r="5" stroke-width="2"><title>2026-10-27  v11  0.13  (ref 57696661, Hammad)</title></circle>
+<circle class="s1 gap" cx="470.2" cy="148.0" r="5" stroke-width="2"><title>2026-10-28  Sam v4 (draw)  0.20  (ref 57721605, Minghao)</title></circle>
+<circle class="ring" cx="470.2" cy="148.0" r="9" stroke-width="1.5"/>
+<text class="t1" x="483.2" y="152.0" font-size="11.5" font-weight="600">0.20 final pick</text>
+<circle class="s1 gap" cx="481.8" cy="204.0" r="5" stroke-width="2"><title>2026-10-29  Sam v4  0.15  (ref 57771898, Minghao)</title></circle>
+<circle class="s1 gap" cx="493.3" cy="204.0" r="5" stroke-width="2"><title>2026-10-30  unlabeled  0.15  (ref 57809493, Minghao)</title></circle>
+<circle class="s2 gap" cx="504.8" cy="226.4" r="5" stroke-width="2"><title>2026-10-31  v12  0.13  (ref 57823000, Hammad)</title></circle>
+<circle class="s1 gap" cx="516.3" cy="226.4" r="5" stroke-width="2"><title>2026-11-01  unlabeled  0.13  (ref 57875466, Minghao)</title></circle>
+<circle class="s1 gap" cx="539.3" cy="181.6" r="5" stroke-width="2"><title>2026-11-03  E33  0.17  (ref 57933867, Minghao)</title></circle>
+<circle class="s2 gap" cx="539.3" cy="204.0" r="5" stroke-width="2"><title>2026-11-03  v12b  0.15  (ref 57945579, Hammad)</title></circle>
+<circle class="s1 gap" cx="550.8" cy="181.6" r="5" stroke-width="2"><title>2026-11-04  E33  0.17  (ref 57982214, Minghao)</title></circle>
+<circle class="s1 gap" cx="562.3" cy="170.4" r="5" stroke-width="2"><title>2026-11-05  unlabeled  0.18  (ref 58027831, Minghao)</title></circle>
+<circle class="s1 gap" cx="573.8" cy="170.4" r="5" stroke-width="2"><title>2026-11-06  unlabeled  0.18  (ref 58055105, Minghao)</title></circle>
+<circle class="s1 gap" cx="585.3" cy="181.6" r="5" stroke-width="2"><title>2026-11-07  unlabeled  0.17  (ref 58096809, Minghao)</title></circle>
+<circle class="s1 gap" cx="596.8" cy="204.0" r="5" stroke-width="2"><title>2026-11-08  unlabeled  0.15  (ref 58128438, Minghao)</title></circle>
+<circle class="s1 gap" cx="619.8" cy="181.6" r="5" stroke-width="2"><title>2026-11-10  E38  0.17  (ref 58187558, Minghao)</title></circle>
+<circle class="s1 gap" cx="631.3" cy="170.4" r="5" stroke-width="2"><title>2026-11-11  unlabeled  0.18  (ref 58227257, Minghao)</title></circle>
+<circle class="s1 gap" cx="642.8" cy="170.4" r="5" stroke-width="2"><title>2026-11-12  unlabeled  0.18  (ref 58259510, Minghao)</title></circle>
+<circle class="s2 gap" cx="665.9" cy="170.4" r="5" stroke-width="2"><title>2026-11-14  v17  0.18  (ref 58329978, Hammad)</title></circle>
+<circle class="s1 gap" cx="670.9" cy="170.4" r="5" stroke-width="2"><title>2026-11-14  E40  0.18  (ref 58340156, Minghao)</title></circle>
+<circle class="s2 gap" cx="677.4" cy="181.6" r="5" stroke-width="2"><title>2026-11-15  v18  0.17  (ref 58365009, Hammad)</title></circle>
+<circle class="s2 gap" cx="688.9" cy="181.6" r="5" stroke-width="2"><title>2026-11-16  v17b  0.17  (ref 58413240, Hammad)</title></circle>
+<circle class="s2 gap" cx="700.4" cy="226.4" r="5" stroke-width="2"><title>2026-11-17  v17c  0.13  (ref 58455727, Hammad)</title></circle>
+<circle class="s2 gap" cx="711.9" cy="226.4" r="5" stroke-width="2"><title>2026-11-18  v18b  0.13  (ref 58498920, Hammad)</title></circle>
+<circle class="s1 gap" cx="723.4" cy="204.0" r="5" stroke-width="2"><title>2026-11-19  E40 repeat  0.15  (ref 58560706, Hammad)</title></circle>
+<circle class="s2 gap" cx="734.9" cy="237.6" r="5" stroke-width="2"><title>2026-11-20  v19  0.12  (ref 58620270, Hammad)</title></circle>
+<circle class="s3 gap" cx="757.9" cy="170.4" r="5" stroke-width="2"><title>2026-11-22  v20  0.18  (ref 58700862, Hammad)</title></circle>
+<circle class="s3 gap" cx="769.4" cy="226.4" r="5" stroke-width="2"><title>2026-11-23  v22  0.13  (ref 58771730, Hammad)</title></circle>
+<circle class="s3 gap" cx="803.9" cy="181.6" r="5" stroke-width="2"><title>2026-11-26  v25  0.17  (ref 58945576, Hammad)</title></circle>
+<circle class="s3 gap" cx="827.0" cy="204.0" r="5" stroke-width="2"><title>2026-11-28  v25b  0.15  (ref 59034302, Hammad)</title></circle>
+<circle class="s3 gap" cx="838.5" cy="237.6" r="5" stroke-width="2"><title>2026-11-29  v27  0.12  (ref 59109552, Hammad)</title></circle>
+<circle class="s3 gap" cx="861.5" cy="204.0" r="5" stroke-width="2"><title>2026-12-01  v28  0.15  (ref 59190209, Hammad)</title></circle>
+</svg>

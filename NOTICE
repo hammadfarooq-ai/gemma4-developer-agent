@@ -1,0 +1,12 @@
+Gemma 4 Developer Agent: team work for the Kaggle "Google: The Gemma 4 Developer Agent" competition
+Copyright 2026 Hammad Farooq, Minghao Xia and Emanuele
+
+This product includes agent bundles and ideas from public Kaggle notebooks, credited in README.md:
+- Budget-Fit Single Agent ("Sam" base) by Wilmer E. Henao (verracodeguacas), Apache License 2.0
+- Budget-Aware v2 / Short-Prompt by Igor Zharov (flexonafft), Apache License 2.0
+- Idris v24 by Muhammed Idris Bin Yacoob, Apache License 2.0
+- "LB 0.22 four config files" by Mikkel Chavez Petersen
+- g4-edit checked editor skill by yiyu0716
+- Guarded shell-edit idea by Arsen Zakaryan (arsen123), MIT License
+
+Third-party parts keep their authors' licences and terms.
